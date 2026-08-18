@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathHub - Formula Izlew</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Math<span>Hub</span></h1>
+            <p>Matematikalıq formulalar hám túsindirmeler</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Formulanı jazıń (mısalı: kvadrat, pifagor, maydan)..." oninput="searchFormula()">
+        </div>
+
+        <div id="resultArea" class="result-container">
+            <!-- Izlew nátiyjesi usı jerge shıǵadı -->
+            <div class="empty-state">Izlew ushın nárse jazıń...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
